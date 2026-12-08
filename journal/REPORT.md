@@ -1,6 +1,6 @@
 # Forward journal report
 
-Scored from `journal/recommendations.csv` with prices through 2026-12-03.
+Scored from `journal/recommendations.csv` with prices through 2026-12-07.
 
 Outcome of a recommendation: the symbol's return from the next session's open to the close 5 or 21 sessions later, minus SPY's return over the same window. Outcomes are averaged within each day first (symbols move together), and only days at least one horizon apart are used, so every observation is independent. Each experiment is scored on its own. Outcomes are before trading costs and taxes, and SPY's own rows are left out (against itself its excess is always zero).
 
@@ -10,7 +10,7 @@ Outcome of a recommendation: the symbol's return from the next session's open to
 
 ### 5-session horizon
 
-161 of 200 rows have a finished window.
+168 of 200 rows have a finished window.
 
 | Label | Independent days | Mean excess vs SPY | Hit rate vs SPY | t-stat |
 | --- | --- | --- | --- | --- |
@@ -32,7 +32,7 @@ Outcome of a recommendation: the symbol's return from the next session's open to
 
 ### 21-session horizon
 
-91 of 200 rows have a finished window.
+105 of 200 rows have a finished window.
 
 | Label | Independent days | Mean excess vs SPY | Hit rate vs SPY | t-stat |
 | --- | --- | --- | --- | --- |
