@@ -1,6 +1,6 @@
 # Forward journal report
 
-Scored from `journal/recommendations.csv` with prices through 2026-12-07.
+Scored from `journal/recommendations.csv` with prices through 2026-12-10.
 
 Outcome of a recommendation: the symbol's return from the next session's open to the close 5 or 21 sessions later, minus SPY's return over the same window. Outcomes are averaged within each day first (symbols move together), and only days at least one horizon apart are used, so every observation is independent. Each experiment is scored on its own. Outcomes are before trading costs and taxes, and SPY's own rows are left out (against itself its excess is always zero).
 
@@ -10,44 +10,44 @@ Outcome of a recommendation: the symbol's return from the next session's open to
 
 ### 5-session horizon
 
-168 of 200 rows have a finished window.
+175 of 200 rows have a finished window.
 
 | Label | Independent days | Mean excess vs SPY | Hit rate vs SPY | t-stat |
 | --- | --- | --- | --- | --- |
-| Strong buy | 7 | -1.14% | 29% | -2.65 |
-| Buy | 6 | +0.63% | 50% | 1.03 |
-| Neutral | 7 | +0.90% | 71% | 0.96 |
+| Strong buy | 8 | -0.86% | 38% | -1.86 |
+| Buy | 7 | +0.53% | 43% | 1.00 |
+| Neutral | 8 | +0.79% | 62% | 0.97 |
 
 | Strategy | Bullish: days | Bullish: mean excess | Not bullish: days | Not bullish: mean excess |
 | --- | --- | --- | --- | --- |
-| bollinger_reversion | 7 | -1.47% | 7 | -0.36% |
-| donchian_breakout | 7 | -0.66% | 7 | -0.67% |
-| faber_trend | 7 | -0.33% | 7 | -1.04% |
-| ma_crossover | 7 | -0.92% | 7 | +0.78% |
-| rsi2_reversion | 6 | -3.05% | 7 | -0.37% |
-| tsmom | 7 | -0.95% | 7 | +0.41% |
-| xs_momentum | 7 | +1.03% | 7 | -1.36% |
+| bollinger_reversion | 8 | -1.40% | 8 | +0.02% |
+| donchian_breakout | 8 | -0.36% | 8 | -0.54% |
+| faber_trend | 8 | -0.16% | 8 | -0.91% |
+| ma_crossover | 8 | -0.70% | 8 | +0.71% |
+| rsi2_reversion | 7 | -2.44% | 8 | -0.29% |
+| tsmom | 8 | -0.72% | 8 | +0.36% |
+| xs_momentum | 8 | +1.23% | 8 | -1.22% |
 
 > **Too early to conclude anything.** Some rows above rest on fewer than 60 independent observations. With so few, an average can easily be large and still be luck: a t-statistic below about 2 (or 3, given how many numbers this report shows) is no evidence of skill, and even a large one can flip as more days arrive.
 
 ### 21-session horizon
 
-105 of 200 rows have a finished window.
+126 of 200 rows have a finished window.
 
 | Label | Independent days | Mean excess vs SPY | Hit rate vs SPY | t-stat |
 | --- | --- | --- | --- | --- |
 | Strong buy | 2 | -3.07% | 50% | -0.93 |
 | Buy | 2 | -1.54% | 50% | -0.60 |
-| Neutral | 2 | +4.94% | 100% | 1.35 |
+| Neutral | 2 | +5.14% | 100% | 1.48 |
 
 | Strategy | Bullish: days | Bullish: mean excess | Not bullish: days | Not bullish: mean excess |
 | --- | --- | --- | --- | --- |
-| bollinger_reversion | 2 | -0.20% | 2 | -1.34% |
-| donchian_breakout | 2 | -2.40% | 2 | +0.97% |
-| faber_trend | 2 | -1.14% | 2 | -1.07% |
-| ma_crossover | 2 | -2.81% | 2 | +4.94% |
-| rsi2_reversion | 2 | -1.19% | 2 | -0.58% |
-| tsmom | 2 | -2.88% | 2 | +3.05% |
-| xs_momentum | 2 | +3.97% | 2 | -3.98% |
+| bollinger_reversion | 2 | -0.20% | 2 | -1.28% |
+| donchian_breakout | 2 | -2.31% | 2 | +0.97% |
+| faber_trend | 2 | -1.14% | 2 | -0.97% |
+| ma_crossover | 2 | -2.81% | 2 | +5.14% |
+| rsi2_reversion | 2 | -1.19% | 2 | -0.52% |
+| tsmom | 2 | -2.88% | 2 | +3.25% |
+| xs_momentum | 2 | +3.97% | 2 | -3.94% |
 
 > **Too early to conclude anything.** Some rows above rest on fewer than 60 independent observations. With so few, an average can easily be large and still be luck: a t-statistic below about 2 (or 3, given how many numbers this report shows) is no evidence of skill, and even a large one can flip as more days arrive.
